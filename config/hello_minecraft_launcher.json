@@ -1,0 +1,7 @@
+{
+  "package": "hello-minecraft-launcher-trainer-suite",
+  "target": "Hello Minecraft! Launcher",
+  "version": "v3.2.1",
+  "arch": "x86_64",
+  "salt": "53754a"
+}
