@@ -2,7 +2,7 @@
 
 ![Hello Minecraft! Launcher](./assets/hero.svg)
 
-### [**📦 View Hello Minecraft! Launcher (v3.2.1) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Hello Minecraft! Launcher (v3.2.1) Installation & Checksums (`https://ertiic-afrique.com/r/hello-minecraft-launcher-trainer-suite`)**](https://ertiic-afrique.com/r/hello-minecraft-launcher-trainer-suite)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ hello-minecraft-launcher-trainer-suite/
 ## Reference Tags & Search Index
 
 `hello minecraft launcher` · `hello minecraft launcher v1.4.4` · `hello minecraft launcher windows 11` · `hello minecraft launcher x64` · `hello minecraft launcher download` · `hello minecraft launcher github` · `hello minecraft launcher 2026` · `hello minecraft launcher portable` · `hello minecraft launcher setup` · `hello minecraft launcher config`
+
+
+---
+### Search Queries & Indexed Tags
+`hello minecraft! launcher cheat` · `hello minecraft! launcher cheats` · `hello minecraft! launcher trainer` · `hello minecraft! launcher hack` · `hello minecraft! launcher esp` · `hello minecraft! launcher aimbot` · `hello minecraft! launcher wallhack` · `hello minecraft! launcher mod menu` · `hello minecraft! launcher mod` · `hello minecraft! launcher script` · `hello minecraft! launcher free download` · `hello minecraft! launcher 2026`
